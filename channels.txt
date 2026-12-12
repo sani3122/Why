@@ -48,3 +48,5 @@ Sky Sports+,https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.
 Sky Sports Mix,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
 UNITE8 SPORTS 1,http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
 UNITE8 SPORTS 2,http://skysmt.com:8080/live/1728393944/1929939394/347784.m3u8
+STAR SPORTS 1,https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fstarsports1.m3u8
+STAR SPORTS 2,https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fstarsports2.m3u8
