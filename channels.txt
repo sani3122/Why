@@ -57,5 +57,9 @@ FOX Deportes,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpo
 FOX,https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/clients/enc/ajfoeddkbz/out/v1/b78800b9b2304879b15843f455836829/cenc.mpd|f6564ec2aee819046328a0e153be574d:ff46a8a1031eb27ef22576a077c98ab7
 EUROSPORT INDIA,https://channel.mdshahinurislammdsaifulislam1.workers.dev/eurosport.m3u8
 Band Sports Brazil HD,https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbandsportsbr.m3u8
+FOX Sports 2,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
+FOX Sports 1,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16
+
+
 
 
